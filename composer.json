@@ -1,0 +1,31 @@
+{
+    "name": "genproframework/extensions",
+    "description": "GenPro Framework Extensions - Export, Upload, PDF, Workflow, etc",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Najib Wahid",
+            "email": "najib@genpro.my"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "genproframework/contracts": "^1.0",
+        "mpdf/mpdf": "^8.1",
+        "phpoffice/phpword": "^1.2",
+        "phpoffice/phpspreadsheet": "^1.29",
+        "dompdf/dompdf": "^2.0",
+        "tecnickcom/tcpdf": "^6.7"
+    },
+    "suggest": {
+        "setasign/fpdi": "For PDF manipulation"
+    },
+    "autoload": {
+        "psr-4": {
+            "GenProFramework\\Extensions\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
